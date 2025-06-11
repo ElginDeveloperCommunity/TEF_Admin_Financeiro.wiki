@@ -12,9 +12,7 @@ Após o primeiro contato com o executivo comercial da Elgin, será necessário d
 ## 2. Preenchimento do Formulário
 Baixe e preencha o formulário com os dados solicitados:
 
-📄 Formulário de Emissão de Contrato – TEF
-
-
+📄 [**Formulário de Emissão de Contrato – TEF**](https://github.com/user-attachments/files/20694986/FORMULARIO.EMISSAO.CONTRATO.-.TEF.1.xlsx)
 
 ![Imagem1](https://github.com/user-attachments/assets/5e470370-8273-4ebc-9295-1816797495b2)
 
