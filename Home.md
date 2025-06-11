@@ -1,1 +1,1 @@
-Welcome to the TEF_Admin_Financeiro wiki!
+* [**Como se tornar um parceiro TEF Elgin**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/Como-se-tornar-um-parceiro-TEF-Elgin)
