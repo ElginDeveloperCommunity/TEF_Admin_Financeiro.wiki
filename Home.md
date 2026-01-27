@@ -1,1 +1,3 @@
-* [**Como se tornar um parceiro TEF Elgin**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/Como-se-tornar-um-parceiro-TEF-Elgin)
+* [**Como se tornar um parceiro TEF Elgin**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/01.-Como-se-tornar-um-parceiro-TEF-Elgin)
+* [**Primeiro acesso - criar autenticação de dois fatores**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/02.-Primeiro-acesso-(cria%C3%A7%C3%A3o-Google-Authenticator))
+* [**Colocação de pedidos**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/03.-Inser%C3%A7%C3%A3o-de-pedidos)
