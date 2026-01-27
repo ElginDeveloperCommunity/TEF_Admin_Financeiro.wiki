@@ -1,3 +1,5 @@
 * [**Como se tornar um parceiro TEF Elgin**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/01.-Como-se-tornar-um-parceiro-TEF-Elgin)
 * [**Primeiro acesso - criar autenticação de dois fatores**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/02.-Primeiro-acesso-(cria%C3%A7%C3%A3o-Google-Authenticator))
 * [**Colocação de pedidos**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/03.-Inser%C3%A7%C3%A3o-de-pedidos)
+* [**Adição ou Exclusão de PDVs**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/04.-Adi%C3%A7%C3%A3o-ou-Exclus%C3%A3o-de-PDVs)
+* [**Inclusão e Exclusão de Adquirentes, Roteamento de Bandeiras**](https://github.com/ElginDeveloperCommunity/TEF_Admin_Financeiro/wiki/05.-Inclus%C3%A3o-Exclus%C3%A3o-de-Adquirentes,-Roteamento-de-Bandeiras)
